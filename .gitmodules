@@ -1,0 +1,3 @@
+[submodule "gmac-landing-transformer"]
+	path = gmac-landing-transformer
+	url = https://github.com/ASHMADAEV/gmac-landing-transformer.git
